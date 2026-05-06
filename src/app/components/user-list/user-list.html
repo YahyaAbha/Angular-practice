@@ -1,0 +1,38 @@
+<p>user-list works!</p>
+@if (userData()) {
+  <ul style="margin-left: 20px">
+    @for (user of userData(); track user.id) {
+      <div
+        style="
+          border-bottom: 1px solid rgba(94, 94, 94, 0.404);
+          padding: 10px;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+        "
+        class="max-w-lg shadow-md m-4 p-4 rounded-lg"
+      >
+        <ul class="">
+          <li>{{ user.id }}</li>
+          <li>{{ user.name }}</li>
+          <li>{{ user.age }}</li>
+          <li>{{ user.email }}</li>
+        </ul>
+        <div style="display: flex; gap: 10px">
+          <button
+            class="bg-black border border-black text-white px-5 py-1 rounded-lg cursor-pointer hover:bg-white hover:text-black font-bold transition-all duration-150 ease-in-out"
+            (click)="deleteUser(user.id)"
+          >
+            Delete
+          </button>
+          <button
+            class="bg-black border border-black text-white px-5 py-1 rounded-lg cursor-pointer hover:bg-white hover:text-black font-bold transition-all duration-150 ease-in-out"
+            (click)="updateUser(user.id)"
+          >
+            Edit
+          </button>
+        </div>
+      </div>
+    }
+  </ul>
+}

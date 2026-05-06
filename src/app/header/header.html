@@ -1,0 +1,25 @@
+<header class="header">
+  <h1>My App</h1>
+
+  <input type="checkbox" id="menu-toggle" class="checkbox" />
+  <label for="menu-toggle" class="icon-label">
+    <i class="fa-solid fa-bars icon"></i>
+  </label>
+
+  <ul>
+    <li>
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }"
+        >Home</a
+      >
+    </li>
+    <li>
+      <a routerLink="/user-list" routerLinkActive="active">User List</a>
+    </li>
+    <li>
+      <a routerLink="/add-user" routerLinkActive="active">Add user</a>
+    </li>
+    <li>
+      <a routerLink="/about" routerLinkActive="active">About</a>
+    </li>
+  </ul>
+</header>
