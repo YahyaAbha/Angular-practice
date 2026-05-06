@@ -6,7 +6,7 @@ import { user } from './userInterface';
   providedIn: 'root',
 })
 export class UserService {
-  url = 'http://localhost:3000/users';
+  url = 'https://69fb411988a7af0ecca8d904.mockapi.io/users';
   constructor(private http: HttpClient) {}
   getUser() {
     return this.http.get<user[]>(this.url);
